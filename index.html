@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>个人日志</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head><body>
+<div class="shell"><header><div class="brand"><span class="mark">日</span><div><p class="eyebrow">PERSONAL JOURNAL</p><h1 id="site-title">个人日志</h1></div></div><button id="theme" aria-label="切换颜色主题">切换主题</button></header>
+<section class="intro"><p class="eyebrow">日常 · 记录 · 思考</p><h2>把日子写下来。</h2><p>一些值得留下的文字，以及明天的计划。</p></section>
+<section class="access" aria-label="访问权限"><div><strong id="mode">公开阅读</strong><p id="status" role="status">正在加载日志……</p></div><form id="unlock"><label class="sr" for="password">阅读密码</label><input id="password" type="password" autocomplete="off" placeholder="输入阅读密码" required><button type="submit" id="unlock-btn">解锁</button></form><button id="lock" hidden>退出私密阅读</button></section>
+<main><aside><h2>日期归档</h2><div class="calendar-head"><button id="prev" aria-label="上个月">‹</button><strong id="month"></strong><button id="next" aria-label="下个月">›</button></div><div id="calendar" class="calendar"></div><button class="full" id="all">全部日期</button><h2>搜索</h2><label class="sr" for="search">搜索可见日志</label><input id="search" type="search" placeholder="标题或正文"><p class="hint">只搜索当前有权阅读的内容。</p></aside>
+<section class="journal"><div class="list-head"><h2 id="list-title">全部日志</h2><span id="count"></span></div><div id="entries"></div><button id="more" class="full" hidden>加载更多</button></section></main><footer>个人日志 · 按日记录</footer></div></body></html>
